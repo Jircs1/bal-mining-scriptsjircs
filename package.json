@@ -24,7 +24,7 @@
         "husky": "^4.2.5",
         "isomorphic-fetch": "^2.2.1",
         "prettier": "^2.0.5",
-        "pretty-quick": "^2.0.1",
+        "pretty-quick": "^4.1.0",
         "regenerator-runtime": "^0.13.7",
         "require-context": "^1.1.0",
         "typescript": "^3.9.7",
