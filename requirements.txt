@@ -23,9 +23,9 @@ google-cloud-core==1.4.3
 google-crc32c==1.0.0
 google-resumable-media==1.1.0
 googleapis-common-protos==1.52.0
-grpcio==1.32.0
+grpcio==1.58.3
 hexbytes==0.2.1
-idna==2.10
+idna==3.7
 ipfshttpclient==0.6.1
 json5==0.9.5
 jsonschema==3.2.0
@@ -41,7 +41,7 @@ oauthlib==3.1.0
 pandas==1.1.3
 pandas-gbq==0.14.1
 parsimonious==0.8.1
-Pillow==8.0.0
+Pillow==10.3.0
 proto-plus==1.10.2
 protobuf==3.13.0
 pyarrow==1.0.1
@@ -54,16 +54,18 @@ pyrsistent==0.17.3
 python-dateutil==2.8.1
 pytz==2020.1
 PyYAML==5.3.1
-requests==2.24.0
+requests==2.32.2
 requests-oauthlib==1.3.0
 rlp==2.0.0
 rsa==4.6
 six==1.15.0
 toolz==0.11.1
-tqdm==4.51.0
+tqdm==4.66.3
 typing-extensions==3.7.4.3
 typing-inspect==0.6.0
-urllib3==1.25.11
+urllib3==1.26.19
 varint==1.0.2
 web3==5.12.2
 websockets==8.1
+setuptools>=70.0.0 # not directly required, pinned by Snyk to avoid a vulnerability
+zipp>=3.19.1 # not directly required, pinned by Snyk to avoid a vulnerability
